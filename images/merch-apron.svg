@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <rect width="400" height="400" rx="60" fill="#fff5eb"/>
+  <path d="M140 90h120l-10 70h20l20 180c0 20-16 36-36 36H146c-20 0-36-16-36-36l20-180h20z" fill="#e22828"/>
+  <path d="M150 150h100v60H150z" fill="#f7c948"/>
+  <path d="M120 120c-30 10-40 40-40 40l30 20c10-20 20-30 40-36l-30-24z" fill="#ff6a2d"/>
+  <path d="M280 120c30 10 40 40 40 40l-30 20c-10-20-20-30-40-36l30-24z" fill="#ff6a2d"/>
+  <text x="200" y="190" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="20" fill="#1a1413">KITCHEN</text>
+</svg>

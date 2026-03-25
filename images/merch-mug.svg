@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <rect width="400" height="400" rx="60" fill="#fff5eb"/>
+  <rect x="120" y="120" width="140" height="170" rx="22" fill="#f7c948"/>
+  <rect x="140" y="140" width="100" height="90" rx="16" fill="#fff5eb"/>
+  <path d="M260 150h36c18 0 32 14 32 32s-14 32-32 32h-36v-22h30c6 0 10-4 10-10s-4-10-10-10h-30v-22z" fill="#e22828"/>
+  <rect x="110" y="290" width="160" height="22" rx="11" fill="#d4a037"/>
+  <text x="190" y="220" text-anchor="middle" font-family="Space Grotesk, sans-serif" font-size="20" fill="#1a1413">Logo Mug</text>
+</svg>
